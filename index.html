@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <title>Snack Tracker</title>
+  </head>
+
+  <body>
+
+    <header>
+      <h1>Snack Tracker</h1>
+    </header>
+
+    <main id="main">
+
+      <form action="#" method="POST" id="form">
+
+        <h2>Add a new snack</h2>
+
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" placeholder="Apples">
+
+        <label for="category">Category</label>
+        <input type="text" name="category" id="category" placeholder="Fruit">
+
+        <label for="calories">Calories</label>
+        <input type="numer" name="calories" id="calories" placeholder="20">
+
+        <button type="submit">Add Snack</button>
+
+        <p id="error"></p>
+
+      </form>
+
+      <!-- search input -->
+      <label for="search">Search Snacks</label>
+      <input type="search" name="search" id="search" placeholder="bananas">
+
+      <ul id="list">
+        <!-- snack items <li> go here -->
+      </ul>
+
+    </main>
+    
+  </body>
+
+</html>
