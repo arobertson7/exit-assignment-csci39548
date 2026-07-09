@@ -62,11 +62,10 @@ function clearListUI() {
 
 const search_input = document.getElementById('search');
 search_input.addEventListener('input', (e) => {
-  handleSearchInput(e);
+  handleSearchInput(e.target.value.toLowerCase());
 })
 
-function handleSearchInput(e) {
-  const lowercase_search_text = e.target.value.toLowerCase();
+function handleSearchInput(lowercase_search_text) {
   filtered_snacks = [];
   for (const snack of snacks) {
     const lowercase_snack_name = snack.name.toLowerCase();
@@ -108,7 +107,8 @@ add_form.addEventListener('submit', (e) => {
     document.getElementById('category').value = "";
     document.getElementById('calories').value = "";
 
-    render(snacks);
+    // render considering search input
+    handleSearchInput(document.getElementById('search').value.toLowerCase())
   }
 })
 
