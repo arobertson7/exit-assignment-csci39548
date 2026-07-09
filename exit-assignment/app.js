@@ -104,9 +104,9 @@ add_form.addEventListener('submit', (e) => {
     // console.log(snacks)
 
     // clear form fields
-    document.getElementById('name').textContent = "";
-    document.getElementById('category').textContent = "";
-    document.getElementById('calories').textContent = "";
+    document.getElementById('name').value = "";
+    document.getElementById('category').value = "";
+    document.getElementById('calories').value = "";
 
     render(snacks);
   }
