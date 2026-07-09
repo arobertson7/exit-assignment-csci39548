@@ -108,7 +108,7 @@ add_form.addEventListener('submit', (e) => {
     document.getElementById('category').textContent = "";
     document.getElementById('calories').textContent = "";
 
-    render();
+    render(snacks);
   }
 })
 
